@@ -213,6 +213,21 @@ export default function Home() {
             <br />
             Designed for a smarter and more secure financial future.
           </p>
+
+          <div className="hero-actions">
+            <a href="#about" className="primary-btn">
+              Explore More <ArrowRight size={18} />
+            </a>
+            <a href="#services" className="secondary-btn">
+              Our Services <ChevronRight size={17} />
+            </a>
+          </div>
+
+          <div className="hero-trust">
+            <span><ShieldCheck size={17} /> Secure Platform</span>
+            <span><BrainCircuit size={17} /> AI Powered</span>
+            <span><Landmark size={17} /> Smart Banking</span>
+          </div>
         </div>
 
         <div className="bank-bottom-info">
