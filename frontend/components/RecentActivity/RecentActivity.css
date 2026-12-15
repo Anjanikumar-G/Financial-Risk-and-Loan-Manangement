@@ -1,0 +1,56 @@
+
+.recent-activity {
+  margin-top: 35px;
+  padding: 25px;
+  background-color: #FFFDF1;
+  border: 1px solid #59C749;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+  overflow-x: auto;
+}
+
+.recent-activity h2 {
+  color: #060606;
+  margin-bottom: 20px;
+  font-size: 22px;
+}
+
+.recent-activity table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.recent-activity th {
+  background-color: #59C749;
+  padding: 15px;
+  color: #FFFFFF;
+}
+
+.recent-activity td {
+  padding: 15px;
+  border-bottom: 1px solid #EEEEEE;
+  color: #565150;
+}
+
+.status {
+  padding: 6px 12px;
+  border-radius: 15px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.status.approved {
+  background-color: #E3F2E8;
+  color: #347D2B;
+}
+
+.status.pending {
+  background-color: #FFF2D8;
+  color: #A87820;
+}
+
+.status.rejected {
+  background-color: #FBE5E5;
+  color: #B44F4F;
+}

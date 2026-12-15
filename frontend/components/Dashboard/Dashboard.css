@@ -1,0 +1,69 @@
+
+.dashboard-layout {
+  display: flex;
+  min-height: 100vh;
+  background-color: #FFFDF1;
+}
+
+.dashboard-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.dashboard-content {
+  padding: 30px 40px;
+  color: #060606;
+  font-family: Arial, sans-serif;
+}
+
+.dashboard-content h1 {
+  color: #59C749;
+  font-size: 32px;
+}
+
+.dashboard-content p {
+  color: #565150;
+  font-size: 16px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+  .dashboard {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    min-height: auto;
+  }
+
+  .main-content {
+    width: 100%;
+    padding: 15px;
+  }
+
+  .health-cards,
+  .performance-cards {
+    flex-direction: column;
+  }
+
+  .health-card,
+  .performance-card {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .dashboard h1 {
+    font-size: 22px;
+  }
+
+  .dashboard h2 {
+    font-size: 20px;
+  }
+}
+
+
+
+

@@ -1,0 +1,56 @@
+
+.chart-container {
+  margin-top: 30px;
+  padding: 25px;
+  background-color: #FFFDF1;
+  border: 1px solid #59C749;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+  width: 100%;
+  max-width: 420px;
+  box-sizing: border-box;
+}
+
+.chart-container h2 {
+  color: #060606;
+  margin-bottom: 20px;
+}
+
+.chart-container canvas {
+  max-height: 280px;
+}
+
+/* Mobile Chart Responsive */
+
+@media (max-width: 768px) {
+  .chart-container {
+    width: 100%;
+    max-width: 100%;
+    margin: 20px 0;
+    padding: 15px;
+  }
+
+  .chart-container h2 {
+    font-size: 20px;
+  }
+
+  .chart-container canvas {
+    width: 100% !important;
+    max-height: 280px;
+  }
+}
+
+.chart-wrapper {
+  position: relative;
+  width: 100%;
+  height: 280px;
+}
+
+@media (max-width: 768px) {
+  .chart-wrapper {
+    height: 250px;
+  }
+}
+
+
+

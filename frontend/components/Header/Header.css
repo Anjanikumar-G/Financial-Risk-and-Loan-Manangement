@@ -1,0 +1,71 @@
+
+.top-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 25px;
+  background-color: #FFFDF1;
+  border-bottom: 1px solid #59C749;
+  gap: 20px;
+}
+
+.header-title h2 {
+  color: #59C749;
+  margin: 0;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.search-box {
+  padding: 11px 15px;
+  border: 1px solid #59C749;
+  border-radius: 8px;
+  outline: none;
+}
+
+.search-box:focus {
+  border-color: #347D2B;
+}
+
+.notification-btn {
+  background-color: #A5E89A;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.employee-profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.profile-circle {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #59C749;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  color: #060606;
+}
+
+.employee-profile h4 {
+  margin: 0;
+  color: #060606;
+}
+
+.employee-profile p {
+  margin: 4px 0 0;
+  color: #565150;
+  font-size: 12px;
+}
+

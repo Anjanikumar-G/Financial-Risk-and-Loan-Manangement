@@ -1,0 +1,42 @@
+
+.loan-performance {
+  margin: 25px 20px;
+  padding: 20px;
+}
+
+.loan-performance h2 {
+  color: #060606;
+  margin-bottom: 5px;
+}
+
+.loan-performance p {
+  color: #565150;
+  margin-bottom: 20px;
+}
+
+.performance-cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.performance-card {
+  flex: 1;
+  min-width: 180px;
+  padding: 22px;
+  background: #FFFFFF;
+  border: 1px solid #59C749;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.performance-card h3 {
+  color: #565150;
+  font-size: 16px;
+}
+
+.performance-card h2 {
+  color: #59C749;
+  font-size: 25px;
+}
+

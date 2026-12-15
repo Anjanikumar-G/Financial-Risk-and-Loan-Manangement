@@ -1,0 +1,40 @@
+
+.statistics {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-top: 35px;
+}
+
+.stat-card {
+  background-color: #FFFFFF;
+  padding: 25px;
+  border-radius: 12px;
+  border-left: 5px solid #59C749;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+.stat-card h3 {
+  font-size: 16px;
+  color: #565150;
+  margin-bottom: 15px;
+}
+
+.stat-card h2 {
+  font-size: 30px;
+  margin: 0;
+  color: #59C749;
+}
+
+@media (max-width: 900px) {
+  .statistics {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .statistics {
+    grid-template-columns: 1fr;
+  }
+}
+
