@@ -1,3 +1,4 @@
+
 "use client";
 
 import { useState } from "react";
@@ -23,7 +24,9 @@ export default function RegisterPage() {
   const [email, setEmail] = useState("");
   const [phone, setPhone] = useState("");
   const [pan, setPan] = useState("");
-  const [address, setAddress] = useState("");
+  const [state, setState] = useState("");
+  const [city, setCity] = useState("");
+  const [pincode, setPincode] = useState("");
   const [password, setPassword] = useState("");
   const [confirmPassword, setConfirmPassword] = useState("");
 
@@ -60,8 +63,18 @@ export default function RegisterPage() {
       return;
     }
 
-    if (!address.trim()) {
-      setMessage("Please enter your full address.");
+    if (!state.trim()) {
+      setMessage("Please enter your state.");
+      return;
+    }
+
+    if (!city.trim()) {
+      setMessage("Please enter your city.");
+      return;
+    }
+
+    if (!/^[1-9][0-9]{5}$/.test(pincode)) {
+      setMessage("Please enter a valid 6-digit pincode.");
       return;
     }
 
@@ -193,20 +206,60 @@ export default function RegisterPage() {
               />
             </div>
 
-            {/* Full Address */}
-            <label className="auth-label" htmlFor="address">
-              Full Address
+            {/* State */}
+            <label className="auth-label" htmlFor="state">
+              State
             </label>
 
             <div className="auth-input-wrapper">
               <MapPin size={19} />
               <input
-                id="address"
+                id="state"
                 type="text"
-                placeholder="Enter your full residential address"
-                value={address}
-                onChange={(e) => setAddress(e.target.value)}
-                autoComplete="street-address"
+                placeholder="Enter your state"
+                value={state}
+                onChange={(e) => setState(e.target.value)}
+                autoComplete="address-level1"
+                required
+              />
+            </div>
+
+            {/* City */}
+            <label className="auth-label" htmlFor="city">
+              City
+            </label>
+
+            <div className="auth-input-wrapper">
+              <MapPin size={19} />
+              <input
+                id="city"
+                type="text"
+                placeholder="Enter your city"
+                value={city}
+                onChange={(e) => setCity(e.target.value)}
+                autoComplete="address-level2"
+                required
+              />
+            </div>
+
+            {/* Pincode */}
+            <label className="auth-label" htmlFor="pincode">
+              Pincode
+            </label>
+
+            <div className="auth-input-wrapper">
+              <MapPin size={19} />
+              <input
+                id="pincode"
+                type="text"
+                placeholder="Enter your 6-digit pincode"
+                value={pincode}
+                onChange={(e) =>
+                  setPincode(e.target.value.replace(/\D/g, "").slice(0, 6))
+                }
+                maxLength={6}
+                inputMode="numeric"
+                autoComplete="postal-code"
                 required
               />
             </div>
