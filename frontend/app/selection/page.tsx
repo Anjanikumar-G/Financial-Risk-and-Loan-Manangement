@@ -69,6 +69,11 @@ export default function SelectionPage() {
           {roles.map((role) => {
             const Icon = role.icon;
 
+            //admin connection
+            const destination =
+              role.name === "Admin"
+                ? "/admin"
+                : `/login?role=${encodeURIComponent(role.name)}`;
             return (
               <Link
                 key={role.name}
