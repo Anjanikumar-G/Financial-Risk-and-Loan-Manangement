@@ -1,4 +1,3 @@
-
 "use client";
 
 import { useState } from "react";
@@ -15,12 +14,16 @@ import {
   ArrowLeft,
   ShieldCheck,
   CheckCircle2,
+  CreditCard,
+  MapPin,
 } from "lucide-react";
 
 export default function RegisterPage() {
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [phone, setPhone] = useState("");
+  const [pan, setPan] = useState("");
+  const [address, setAddress] = useState("");
   const [password, setPassword] = useState("");
   const [confirmPassword, setConfirmPassword] = useState("");
 
@@ -49,6 +52,16 @@ export default function RegisterPage() {
 
     if (!/^\+?[0-9\s-]{10,15}$/.test(phone)) {
       setMessage("Please enter a valid phone number.");
+      return;
+    }
+
+    if (!/^[A-Z]{5}[0-9]{4}[A-Z]$/.test(pan)) {
+      setMessage("Please enter a valid 10-character PAN number.");
+      return;
+    }
+
+    if (!address.trim()) {
+      setMessage("Please enter your full address.");
       return;
     }
 
@@ -154,6 +167,46 @@ export default function RegisterPage() {
                 value={phone}
                 onChange={(e) => setPhone(e.target.value)}
                 autoComplete="tel"
+                required
+              />
+            </div>
+
+            {/* PAN Card Number */}
+            <label className="auth-label" htmlFor="pan">
+              PAN Card Number
+            </label>
+
+            <div className="auth-input-wrapper">
+              <CreditCard size={19} />
+              <input
+                id="pan"
+                type="text"
+                placeholder="Enter your 10-character PAN number"
+                value={pan}
+                onChange={(e) =>
+                  setPan(e.target.value.toUpperCase().slice(0, 10))
+                }
+                maxLength={10}
+                autoComplete="off"
+                style={{ textTransform: "uppercase" }}
+                required
+              />
+            </div>
+
+            {/* Full Address */}
+            <label className="auth-label" htmlFor="address">
+              Full Address
+            </label>
+
+            <div className="auth-input-wrapper">
+              <MapPin size={19} />
+              <input
+                id="address"
+                type="text"
+                placeholder="Enter your full residential address"
+                value={address}
+                onChange={(e) => setAddress(e.target.value)}
+                autoComplete="street-address"
                 required
               />
             </div>
