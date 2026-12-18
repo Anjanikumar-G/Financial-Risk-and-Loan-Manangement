@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { Dancing_Script } from "next/font/google";
 import {
   Landmark,
   ShieldCheck,
@@ -14,9 +15,12 @@ import {
   UserRound,
   BriefcaseBusiness,
   Crown,
-  CircleHelp,
+  ChevronDown,
 } from "lucide-react";
-
+const dancingScript = Dancing_Script({
+  subsets: ["latin"],
+  weight: ["700"],
+});
 const features = [
   {
     title: "Secure Financial Management",
@@ -112,22 +116,22 @@ const loanServices = [
 
 const faqs = [
   {
-    question: "What is RAINBOW BANK?",
+    question: "What is RAINBOW BANK",
     answer:
       "RAINBOW is a Financial Risk and Loan Management System designed to organize financial services, loan operations and risk analysis in one digital platform.",
   },
   {
-    question: "Who can access the RAINBOW platform?",
+    question: "Who can access the RAINBOW platform",
     answer:
       "The platform provides separate access portals for Customers, Employees, Admins and Super Admins.",
   },
   {
-    question: "How can I access my account?",
+    question: "How can I access my account",
     answer:
       "Choose the Login option and enter your account credentials. Your access will depend on the role assigned to your account.",
   },
   {
-    question: "Can customers apply for loans?",
+    question: "Can customers apply for loans",
     answer:
       "The platform is designed to support customer loan application and management workflows. Available features depend on the connected application services.",
   },
@@ -149,14 +153,17 @@ export default function Home() {
           <span className="bank-particle particle-5" />
 
           <svg
-            className="bank-motion-lines"
-            viewBox="0 0 1200 800"
-            preserveAspectRatio="none"
-          >
-            <path d="M-100 500 C200 150 400 750 650 400 S1000 100 1300 350" />
-            <path d="M-100 620 C250 250 420 850 700 500 S1000 250 1300 450" />
-            <path d="M-100 250 C200 500 500 100 750 350 S1050 650 1300 200" />
-          </svg>
+  className="rainbow-arches"
+  viewBox="0 0 1200 650"
+  preserveAspectRatio="xMidYMid meet"
+  aria-hidden="true"
+>
+  <path fill="none" d="M250 620 A350 350 0 0 1 950 620" stroke="#E77AB5" />
+  <path fill="none" d="M210 620 A390 390 0 0 1 990 620" stroke="#FFAC78" />
+  <path fill="none" d="M170 620 A430 430 0 0 1 1030 620" stroke="#B58AE8" />
+  <path fill="none" d="M130 620 A470 470 0 0 1 1070 620" stroke="#86B8ED" />
+  <path fill="none" d="M90 620 A510 510 0 0 1 1110 620" stroke="#83CDAF" />
+</svg>
         </div>
 
         <header className="bank-intro-header">
@@ -165,7 +172,7 @@ export default function Home() {
             <span>RAINBOW BANK</span>
           </Link>
 
-          <nav className="bank-intro-nav" aria-label="Banking portals">
+          <nav className="bank-intro-nav" aria-label="Banking portals" style={{ display: "none" }}>
             {roles.map((role) => (
               <Link
                 key={role.name}
@@ -180,29 +187,27 @@ export default function Home() {
         <div className="bank-hero-content">
           <div className="bank-hero-kicker">
             <span />
-            THE FUTURE OF SMART FINANCE
+          
           </div>
 
           <p className="bank-pre-title">
-            POWERING TRUST. TRANSFORMING FINANCE.
           </p>
 
-          <h1 className="bank-main-title rb-hero-drift">
-            <span className="bank-title-line logo-word">
-              {"RAINBOW".split("").map((letter, index) => (
+          <h1 className={`${dancingScript.className} bank-main-title rb-hero-drift`} style={{ fontFamily: "'inherit", fontStyle: "italic", fontWeight: 800, letterSpacing: "0.035em" }}>
+            <span className={`${dancingScript.className} bank-title-line logo-word`} style={{ fontFamily: "inherit", fontStyle: "italic", fontWeight: 800, letterSpacing: "0.035em" }}>
+              {"Rainbow".split("").map((letter, index) => (
                 <span key={index} style={{ animationDelay: `${0.3 + index * 0.12}s` }}>
                   {letter}
                 </span>
               ))}
             </span>
 
-            <span className="bank-title-line bank-title-second logo-word">
-              {"BANK".split("").map((letter, index) => (
+            <span className={`${dancingScript.className} bank-title-line bank-title-second logo-word`} style={{ fontFamily: "inherit", fontStyle: "italic", fontWeight: 800, letterSpacing: "0.035em" }}>
+              {"Bank".split("").map((letter, index) => (
                 <span key={index} style={{ animationDelay: `${1.15 + index * 0.12}s` }}>
                   {letter}
                 </span>
               ))}
-              <span style={{ animationDelay: "1.65s" }}>.</span>
             </span>
           </h1>
 
@@ -213,21 +218,6 @@ export default function Home() {
             <br />
             Designed for a smarter and more secure financial future.
           </p>
-
-          <div className="hero-actions">
-            <a href="#about" className="primary-btn">
-              Explore More <ArrowRight size={18} />
-            </a>
-            <a href="#services" className="secondary-btn">
-              Our Services <ChevronRight size={17} />
-            </a>
-          </div>
-
-          <div className="hero-trust">
-            <span><ShieldCheck size={17} /> Secure Platform</span>
-            <span><BrainCircuit size={17} /> AI Powered</span>
-            <span><Landmark size={17} /> Smart Banking</span>
-          </div>
         </div>
 
         <div className="bank-bottom-info">
@@ -289,7 +279,7 @@ export default function Home() {
             Smart Financial Risk &amp; Loan Management System
           </h2>
 
-          <p>
+          <p style={{ fontWeight: 500 }}>
             Experience a modern financial management platform
             designed to simplify loan processing, improve risk
             assessment and provide organized financial services.
@@ -348,7 +338,7 @@ export default function Home() {
         <div className="section-intro">
           <span className="section-tag">WHAT WE PROVIDE</span>
           <h2>Financial Services Made Simple</h2>
-          <p>
+          <p style={{ fontWeight: 500 }}>
             Everything you need for smarter financial risk and
             loan management in one platform.
           </p>
@@ -364,7 +354,7 @@ export default function Home() {
                   <Icon size={29} />
                 </div>
                 <h3>{feature.title}</h3>
-                <p>{feature.description}</p>
+                <p style={{ fontWeight: 500 }}>{feature.description}</p>
               </article>
             );
           })}
@@ -396,13 +386,13 @@ export default function Home() {
           <h2>
             Building a <span>Smarter Financial Future</span>
           </h2>
-          <p>
+          <p style={{ fontWeight: 500 }}>
             RAINBOW is a Financial Risk and Loan Management
             System designed to bring financial services,
             loan operations and risk analysis together in
             one organized digital platform.
           </p>
-          <p>
+          <p style={{ fontWeight: 500 }}>
             Our platform provides dedicated access for
             Customers, Employees, Admins and Super Admins,
             helping each user access the appropriate portal.
@@ -414,11 +404,11 @@ export default function Home() {
       </section>
 
       {/* 3. FOUR ROLE STORY CARDS (100% window width, attached to each other) */}
-      <section className="roles-section rb-full-bleed-roles" id="roles">
+      <section className="roles-section rb-full-bleed-roles" id="roles" style={{ display: "none" }}>
         <div className="rb-roles-header">
           <span className="section-tag">ONE PLATFORM, MULTIPLE PORTALS</span>
           <h2>Designed for Every User</h2>
-          <p>
+          <p style={{ fontWeight: 500 }}>
             Select your account type and access your dedicated
             Rainbow financial portal.
           </p>
@@ -453,7 +443,7 @@ export default function Home() {
         <div className="section-intro">
           <span className="section-tag">OUR LOAN SERVICES</span>
           <h2>Smarter Loan Management</h2>
-          <p>
+          <p style={{ fontWeight: 500 }}>
             Explore the tools and workflows designed to support
             loan applications, assessment and management.
           </p>
@@ -467,7 +457,7 @@ export default function Home() {
               <article key={service.title}>
                 <Icon size={32} />
                 <h3>{service.title}</h3>
-                <p>{service.description}</p>
+                <p style={{ fontWeight: 500 }}>{service.description}</p>
               </article>
             );
           })}
@@ -479,7 +469,7 @@ export default function Home() {
         <div className="section-intro">
           <span className="section-tag">HELP &amp; SUPPORT</span>
           <h2>Frequently Asked Questions</h2>
-          <p>
+          <p style={{ fontWeight: 500 }}>
             Find answers to common questions about the RAINBOW platform.
           </p>
         </div>
@@ -487,11 +477,18 @@ export default function Home() {
         <div className="faq-list">
           {faqs.map((faq) => (
             <details key={faq.question}>
-              <summary>
-                <CircleHelp size={17} />
-                {faq.question}
+              <summary
+                style={{
+                  display: "flex",
+                  flexDirection: "column",
+                  alignItems: "flex-start",
+                  gap: "8px",
+                }}
+              >
+                <span>{faq.question}</span>
+                <ChevronDown size={18} aria-hidden="true" />
               </summary>
-              <p>{faq.answer}</p>
+              <p style={{ fontWeight: 500 }}>{faq.answer}</p>
             </details>
           ))}
         </div>
@@ -505,26 +502,16 @@ export default function Home() {
         </div>
 
         <div className="terms-copy">
-          <p>
-            By accessing the RAINBOW platform, users agree to use
-            the system responsibly and only for their authorized
-            purposes.
-          </p>
-          <p>
-            Users must keep their login credentials confidential
-            and must not attempt to access another user&apos;s account
-            or information without authorization.
-          </p>
-          <p>
-            Information and features displayed on this project
-            platform are intended for demonstration of the
-            Financial Risk and Loan Management System.
-          </p>
-          <p>
-            Access to system features may depend on the user&apos;s
-            assigned role and the services implemented in the
-            application.
-          </p>
+          <ul style={{ fontWeight: 500, lineHeight: 1.8 }}>
+            <li>Users must access the platform only for authorized purposes.</li>
+            <li>Users must keep their login credentials confidential and must not share them with others.</li>
+            <li>Users must not access another person&apos;s account or financial information without permission.</li>
+            <li>Users must provide accurate information when using loan and financial services.</li>
+            <li>Users must use the platform responsibly and must not misuse or disrupt its services.</li>
+            <li>Each user may access only the features permitted by their assigned role.</li>
+            <li>Platform information and features are provided for the Financial Risk and Loan Management System project.</li>
+            <li>Features and services are subject to the functionality implemented in the application.</li>
+          </ul>
         </div>
       </section>
 
@@ -533,11 +520,11 @@ export default function Home() {
         <div>
           <span className="section-tag">GET STARTED WITH RAINBOW</span>
           <h2>Your Financial Journey Starts Here.</h2>
-          <p>
+          <p style={{ fontWeight: 500 }}>
             Explore the Rainbow portal for organized and smarter
             financial risk and loan management.
           </p>
-          <p>
+          <p style={{ fontWeight: 500 }}>
             <ShieldCheck size={16} /> Secure financial management platform
           </p>
         </div>
@@ -554,7 +541,7 @@ export default function Home() {
           RAINBOW BANK
         </Link>
 
-        <p>Financial Risk &amp; Loan Management System</p>
+        <p style={{ fontWeight: 500 }}>Financial Risk &amp; Loan Management System</p>
 
         <span>© 2026 RAINBOW BANK. All Rights Reserved.</span>
       </footer>
