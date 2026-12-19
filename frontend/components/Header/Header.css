@@ -1,0 +1,48 @@
+﻿.top-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 25px;
+  background: #FFFFFF;
+  border-bottom: 1px solid #59C749;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.header-title h2 { color: #000000; margin: 0; }
+.header-actions { display: flex; align-items: center; gap: 15px; flex-wrap: wrap; }
+.search-box {
+  padding: 11px 15px;
+  border: 1px solid #59C749;
+  border-radius: 8px;
+  outline: none;
+  background: #FFFDF1;
+  color: #000000;
+}
+.search-box:focus { border-color: #000000; }
+.notification-btn {
+  background: #59C749;
+  color: #000000;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.employee-profile { display: flex; align-items: center; gap: 10px; }
+.profile-circle {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #59C749;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  color: #000000;
+}
+.employee-profile h4 { margin: 0; color: #000000; }
+.employee-profile p { margin: 4px 0 0; color: #000000; opacity: 0.7; font-size: 12px; }
+@media(max-width:600px) {
+  .top-header { padding: 14px; }
+  .header-actions { width: 100%; }
+  .search-box { min-width: 0; flex: 1; }
+}

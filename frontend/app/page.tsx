@@ -15,6 +15,7 @@ import {
   BriefcaseBusiness,
   Crown,
   CircleHelp,
+  ChevronRight,
 } from "lucide-react";
 
 const features = [
