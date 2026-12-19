@@ -1,12 +1,13 @@
-﻿import Link from "next/link";
+﻿"use client";
+
+import Link from "next/link";
+import { usePathname } from "next/navigation";
 import {
   LayoutDashboard,
   FileText,
   CreditCard,
   ShieldCheck,
   AlertTriangle,
-  Bot,
-  BarChart3,
   LogOut
 } from "lucide-react";
 import "./Sidebar.css";
@@ -16,12 +17,12 @@ const navigationItems = [
   { label: "Loan Applications", href: "/employee/applications", icon: FileText },
   { label: "Credit Assessment", href: "/employee/credit-assessment", icon: CreditCard },
   { label: "Risk Analysis", href: "/employee/risk-assessment", icon: ShieldCheck },
-  { label: "Fraud Detection", href: "/employee/fraud-detection", icon: AlertTriangle },
-  { label: "AI Financial Assistant", href: "/employee/ai-assistant", icon: Bot },
-  { label: "Financial Reports", href: "/employee/reports", icon: BarChart3 }
+  { label: "Fraud Detection", href: "/employee/fraud-detection", icon: AlertTriangle }
 ];
 
 function Sidebar() {
+  const pathname = usePathname();
+
   return (
     <aside className="sidebar">
       <div className="sidebar-brand">
@@ -29,15 +30,20 @@ function Sidebar() {
         <p>Employee Portal</p>
       </div>
 
-      <nav aria-label="Employee navigation">
+      <nav className="sidebar-navigation" aria-label="Employee navigation">
         <ul className="sidebar-nav">
           {navigationItems.map((item) => {
             const Icon = item.icon;
+            const isActive = pathname === item.href;
 
             return (
               <li key={item.href}>
-                <Link href={item.href} className="sidebar-link">
-                  <Icon size={19} />
+                <Link
+                  href={item.href}
+                  className={`sidebar-link${isActive ? " active" : ""}`}
+                  aria-current={isActive ? "page" : undefined}
+                >
+                  <Icon size={20} strokeWidth={2} />
                   <span>{item.label}</span>
                 </Link>
               </li>
@@ -47,7 +53,7 @@ function Sidebar() {
       </nav>
 
       <Link href="/login" className="logout">
-        <LogOut size={19} />
+        <LogOut size={20} />
         <span>Logout</span>
       </Link>
     </aside>
