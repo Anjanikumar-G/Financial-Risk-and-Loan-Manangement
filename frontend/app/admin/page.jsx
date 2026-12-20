@@ -178,23 +178,23 @@ export default function AdminDashboard() {
           </div>
         </header>
 
-        {/* Dashboard Overview */}
-        {activeMenu === "Customer Management" && <CustomerManagement />}
-        <section className="welcome-section">
-          <div>
-            <p className="welcome-tag">SUPER ADMIN PANEL</p>
-            <h2>Welcome to Bank Administration</h2>
-            <p>
-              Manage customers, loan operations, employees and banking
-              activities from one place.
-            </p>
-          </div>
+              {activeMenu === "Customer Management" && <CustomerManagement />}
 
-          <div className="welcome-symbol">
-            <LayoutDashboard size={42} />
-          </div>
-        </section>
+      {/* Dashboard Overview */}
+      <section className="welcome-section">
+        <div>
+          <p className="welcome-tag">SUPER ADMIN PANEL</p>
+          <h2>Welcome to Bank Administration</h2>
+          <p>
+            Manage customers, loan operations, employees and banking
+            activities from one place.
+          </p>
+        </div>
 
+        <div className="welcome-symbol">
+          <LayoutDashboard size={82} />
+        </div>
+      </section>
         {/* Statistics */}
         <section className="dashboard-section">
           <div className="section-heading">
