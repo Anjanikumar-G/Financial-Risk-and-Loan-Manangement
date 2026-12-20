@@ -1,6 +1,7 @@
 
 "use client";
 import AdminCharts from "./components/AdminCharts";
+import CustomerManagement from "./components/CustomerManagement";
 import { useState } from "react";
 import {
   LayoutDashboard,
@@ -178,6 +179,7 @@ export default function AdminDashboard() {
         </header>
 
         {/* Dashboard Overview */}
+        {activeMenu === "Customer Management" && <CustomerManagement />}
         <section className="welcome-section">
           <div>
             <p className="welcome-tag">SUPER ADMIN PANEL</p>
