@@ -14,16 +14,16 @@ export default function CustomerManagement() {
   );
 
   return (
-    <div>
-      <h2>Customer Management</h2>
+      <div style={{ padding: "20px", background: "#e8f5e9" }}>
+<h2 style={{ color: "#1b5e20" }}>Customer Management</h2>
       <input
         placeholder="Search customer..."
         value={search}
         onChange={(e) => setSearch(e.target.value)}
-        style={{ padding: "8px", margin: "10px 0", width: "300px" }}
+       style={{ padding: "8px", margin: "10px 0", width: "300px", border: "2px solid #2e7d32", borderRadius: "5px" }}
       />
-      <table border="1" cellPadding="10" style={{ width: "100%" }}>
-        <thead>
+      <table border="1" cellPadding="10" style={{ width: "100%", borderCollapse: "collapse", background: "white" }}>
+        <thead style={{ background: "#2e7d32", color: "white" }}>
           <tr><th>Name</th><th>Email</th><th>Loan</th><th>Status</th></tr>
         </thead>
         <tbody>
