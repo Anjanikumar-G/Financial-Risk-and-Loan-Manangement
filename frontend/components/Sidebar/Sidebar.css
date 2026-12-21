@@ -1,0 +1,139 @@
+﻿.sidebar {
+  width: 260px;
+  min-width: 260px;
+  flex: 0 0 260px;
+  min-height: 100vh;
+  height: 100vh;
+  position: sticky;
+  top: 0;
+  align-self: flex-start;
+  overflow-y: auto;
+  background: #59C749;
+  color: #000000;
+  padding: 28px 18px 22px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar-brand {
+  padding: 8px 10px 30px;
+  border-bottom: 1px solid rgba(0,0,0,0.15);
+  margin-bottom: 24px;
+}
+
+.sidebar-brand h2 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.sidebar-brand p {
+  margin: 7px 0 0;
+  font-size: 13px;
+  opacity: 0.8;
+}
+
+.sidebar-navigation {
+  width: 100%;
+}
+
+.sidebar-nav {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.sidebar-nav li {
+  width: 100%;
+  margin: 0;
+}
+
+.sidebar-link,
+.logout {
+  width: 100%;
+  min-height: 48px;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 12px 14px;
+  box-sizing: border-box;
+  color: #000000;
+  text-decoration: none;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.35;
+  white-space: nowrap;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.sidebar-link svg,
+.logout svg {
+  flex: 0 0 20px;
+}
+
+.sidebar-link span,
+.logout span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.sidebar-link:hover,
+.logout:hover {
+  background: rgba(255,255,255,0.35);
+}
+
+.sidebar-link.active {
+  background: #FFFDF1;
+  color: #000000;
+  font-weight: 750;
+  box-shadow: 0 2px 7px rgba(0,0,0,0.10);
+}
+
+.logout {
+  margin-top: auto;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .sidebar {
+    position: relative;
+    width: 100%;
+    min-width: 0;
+    height: auto;
+    min-height: auto;
+    padding: 16px;
+  }
+
+  .sidebar-brand {
+    padding: 5px 8px 15px;
+    margin-bottom: 14px;
+  }
+
+  .sidebar-nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .sidebar-nav li {
+    width: auto;
+  }
+
+  .sidebar-link,
+  .logout {
+    width: auto;
+    min-height: 42px;
+    padding: 10px 12px;
+    font-size: 12px;
+  }
+
+  .logout {
+    margin-top: 12px;
+  }
+}

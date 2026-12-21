@@ -68,7 +68,6 @@ export default function SelectionPage() {
         <div className="role-grid">
           {roles.map((role) => {
             const Icon = role.icon;
-
             return (
               <Link
                 key={role.name}

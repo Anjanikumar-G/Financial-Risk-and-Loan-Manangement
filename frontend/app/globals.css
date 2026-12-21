@@ -1423,7 +1423,6 @@ a {
 /* =========================================
    RAINBOW OFFICIAL THEME AB-01
    Modern Minimal Fintech UI
-========================================= */
 
 :root {
   --background: #FFFDF1;
@@ -1748,7 +1747,6 @@ body {
 
 /* =========================================
    RAINBOW AB-01 — ANIMATED OPENING SLIDE
-========================================= */
 
 .rainbow-intro {
   position: relative;
@@ -1990,7 +1988,6 @@ body {
    RAINBOW BANK — CINEMATIC MOTION DESIGN
    Google Font: Outfit
    Official Theme: AB-01
-========================================== */
 
 .rainbow-intro {
   position: relative;
@@ -4527,7 +4524,6 @@ header.navbar .nav-actions {
    RAINBOW BANK — MILKY + MANTIS OFFICIAL THEME (MB-01)
    Theme-only replacement. Existing layout, content, routes,
    animations, transitions and responsive rules are preserved.
-========================================================= */
 
 :root {
   --background: #FFFDF1;
@@ -7744,7 +7740,6 @@ p,
 /* =====================================================
    RAINBOW BANK - FINAL CUSTOMER DASHBOARD UI FIX
    Append this at the VERY END of globals.css
-===================================================== */
 
 /* 1. Improve overall dashboard readability */
 .customer-app {
@@ -8026,7 +8021,6 @@ p,
 /* ==========================================
    RAINBOW BANK - DASHBOARD READABILITY FIX
    Add at the VERY END of globals.css
-========================================== */
 
 /* 1. DASHBOARD - QUICK SERVICES FOUR BOXES */
 
