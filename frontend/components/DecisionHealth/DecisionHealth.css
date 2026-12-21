@@ -1,0 +1,16 @@
+﻿.decision-health { margin-top: 25px; padding: 20px; }
+.decision-health h2 { color: #000000; margin-bottom: 5px; }
+.decision-health p { color: #000000; opacity: 0.7; margin-bottom: 20px; }
+.health-cards { display: flex; gap: 20px; flex-wrap: wrap; }
+.health-card {
+  flex: 1;
+  min-width: 180px;
+  background: #FFFFFF;
+  color: #000000;
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid #59C749;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+.health-card h3 { font-size: 16px; color: #000000; }
+.health-card h2 { font-size: 28px; color: #59C749; }

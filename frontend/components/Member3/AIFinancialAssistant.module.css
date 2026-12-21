@@ -1,0 +1,281 @@
+
+.aiAssistantPage {
+  padding: 24px;
+  min-height: 100%;
+  background: #FFFDF1;
+  color: #000000;
+}
+
+.aiAssistantHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 24px;
+}
+
+.aiAssistantHeader h2 {
+  margin: 0 0 8px;
+  font-size: 25px;
+  color: #000000;
+}
+
+.aiAssistantHeader p {
+  margin: 0;
+  color: #000000;
+}
+
+.aiDemoBadge {
+  padding: 7px 14px;
+  border-radius: 20px;
+  background: #FFFDF1;
+  color: #000000;
+  border: 1px solid #59C749;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.aiAssistantLayout {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(240px, 1fr);
+  gap: 20px;
+  align-items: start;
+}
+
+.aiChatSection,
+.aiSuggestions {
+  background: #FFFFFF;
+  border: 1px solid #000000;
+  border-radius: 13px;
+}
+
+.aiChatSection {
+  display: flex;
+  flex-direction: column;
+  min-height: 570px;
+  overflow: hidden;
+}
+
+.aiChatHeader {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 18px 20px;
+  border-bottom: 1px solid #000000;
+  background: #59C749;
+  color: #FFFFFF;
+}
+
+.aiAvatar {
+  width: 43px;
+  height: 43px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #FFFFFF;
+  color: #000000;
+  font-weight: 700;
+}
+
+.aiChatHeader h3 {
+  margin: 0 0 5px;
+  font-size: 16px;
+  color: #FFFFFF;
+}
+
+.aiChatHeader span {
+  font-size: 12px;
+  color: #FFFFFF;
+}
+
+.aiMessages {
+  flex: 1;
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  overflow-y: auto;
+  max-height: 440px;
+  background: #FFFFFF;
+}
+
+.aiMessageRow {
+  display: flex;
+}
+
+.user {
+  justify-content: flex-end;
+}
+
+.ai {
+  justify-content: flex-start;
+}
+
+.aiMessage {
+  max-width: 82%;
+  padding: 13px 16px;
+  border-radius: 12px;
+  background: #FFFDF1;
+  border: 1px solid #000000;
+  color: #000000;
+  line-height: 1.6;
+}
+
+.user .aiMessage {
+  background: #59C749;
+  color: #FFFFFF;
+}
+
+.aiSender {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 11px;
+  font-weight: 700;
+  color: #000000;
+}
+
+.user .aiSender {
+  color: #FFFFFF;
+}
+
+.aiMessage p {
+  margin: 0;
+  font-size: 13px;
+}
+
+.aiInputArea {
+  display: flex;
+  gap: 10px;
+  padding: 16px;
+  border-top: 1px solid #000000;
+  background: #FFFFFF;
+}
+
+.aiInputArea input {
+  flex: 1;
+  min-width: 0;
+  padding: 12px 14px;
+  border: 1px solid #000000;
+  border-radius: 8px;
+  outline: none;
+  background: #FFFDF1;
+  color: #000000;
+  font-size: 13px;
+}
+
+.aiInputArea input:focus {
+  border-color: #59C749;
+}
+
+.aiInputArea button {
+  padding: 11px 22px;
+  border: 1px solid #59C749;
+  border-radius: 8px;
+  background: #59C749;
+  color: #FFFFFF;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.aiInputArea button:hover:not(:disabled) {
+  background: #FFFDF1;
+  color: #000000;
+}
+
+.aiInputArea button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.aiSuggestions {
+  padding: 20px;
+  color: #000000;
+}
+
+.aiSuggestions h3 {
+  margin: 0 0 8px;
+  font-size: 17px;
+  color: #000000;
+}
+
+.aiSuggestions > p {
+  margin: 0 0 17px;
+  font-size: 13px;
+  color: #000000;
+}
+
+.aiSuggestionBtn {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 11px;
+  border: 1px solid #59C749;
+  border-radius: 8px;
+  background: #FFFDF1;
+  color: #000000;
+  text-align: left;
+  font-size: 12px;
+  line-height: 1.5;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.aiSuggestionBtn:hover {
+  background: #59C749;
+  color: #FFFFFF;
+  border-color: #59C749;
+}
+
+.aiAssistantNote {
+  margin-top: 20px;
+  padding: 14px;
+  border-radius: 9px;
+  border: 1px solid #59C749;
+  background: #FFFDF1;
+  color: #000000;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.aiAssistantNote strong {
+  color: #000000;
+}
+
+.aiAssistantNote p {
+  margin: 6px 0 0;
+  color: #000000;
+}
+
+@media (max-width: 850px) {
+  .aiAssistantLayout {
+    grid-template-columns: 1fr;
+  }
+
+  .aiChatSection {
+    min-height: 500px;
+  }
+}
+
+@media (max-width: 550px) {
+  .aiAssistantPage {
+    padding: 15px;
+  }
+
+  .aiAssistantHeader {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .aiMessage {
+    max-width: 95%;
+  }
+
+  .aiInputArea {
+    padding: 12px;
+  }
+
+  .aiInputArea button {
+    padding: 10px 14px;
+  }
+}

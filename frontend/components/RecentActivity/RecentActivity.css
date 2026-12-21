@@ -1,0 +1,17 @@
+﻿.recent-activity {
+  margin-top: 35px;
+  padding: 25px;
+  background: #FFFFFF;
+  border: 1px solid #59C749;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+  overflow-x: auto;
+}
+.recent-activity h2 { color: #000000; margin-bottom: 20px; font-size: 22px; }
+.recent-activity table { width: 100%; border-collapse: collapse; text-align: left; }
+.recent-activity th { background: #59C749; padding: 15px; color: #000000; }
+.recent-activity td { padding: 15px; border-bottom: 1px solid rgba(0,0,0,0.12); color: #000000; }
+.status { padding: 6px 12px; border-radius: 15px; font-size: 13px; font-weight: bold; }
+.status.approved { background: rgba(89,199,73,0.2); color: #000000; }
+.status.pending { background: #FFFDF1; color: #000000; border: 1px solid #59C749; }
+.status.rejected { background: rgba(0,0,0,0.08); color: #000000; }
