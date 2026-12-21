@@ -1,0 +1,139 @@
+﻿.top-header {
+  width: 100%;
+  min-height: 92px;
+  padding: 16px 28px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: 24px;
+  background: #FFFFFF;
+  border-bottom: 1px solid #59C749;
+}
+
+.header-title {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.header-title h2 {
+  color: #000000;
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.header-actions {
+  display: flex;
+  flex: 0 0 auto;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: nowrap;
+  gap: 16px;
+}
+
+.search-box {
+  width: 260px;
+  height: 48px;
+  padding: 11px 15px;
+  box-sizing: border-box;
+  border: 1px solid #59C749;
+  border-radius: 9px;
+  outline: none;
+  background: #FFFDF1;
+  color: #000000;
+  font-size: 14px;
+}
+
+.search-box:focus {
+  border-color: #000000;
+}
+
+.notification-btn {
+  width: 48px;
+  height: 48px;
+  flex: 0 0 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #59C749;
+  color: #000000;
+  border: none;
+  border-radius: 9px;
+  cursor: pointer;
+}
+
+.employee-profile {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  flex: 0 0 auto;
+  gap: 12px;
+  white-space: nowrap;
+}
+
+.profile-circle {
+  width: 44px;
+  height: 44px;
+  flex: 0 0 44px;
+  border-radius: 50%;
+  background: #59C749;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  color: #000000;
+}
+
+.employee-profile h4 {
+  margin: 0;
+  color: #000000;
+  font-size: 15px;
+}
+
+.employee-profile p {
+  margin: 4px 0 0;
+  color: #000000;
+  opacity: 0.7;
+  font-size: 12px;
+}
+
+@media (max-width: 900px) {
+  .top-header {
+    flex-wrap: wrap;
+    min-height: auto;
+    padding: 16px;
+  }
+
+  .header-title {
+    flex-basis: 100%;
+  }
+
+  .header-actions {
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  .search-box {
+    flex: 1;
+    min-width: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .header-actions {
+    gap: 9px;
+  }
+
+  .search-box {
+    width: auto;
+  }
+
+  .employee-profile {
+    gap: 7px;
+  }
+}
