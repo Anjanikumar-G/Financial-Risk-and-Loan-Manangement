@@ -172,11 +172,15 @@ export default function Home() {
             <span>RAINBOW BANK</span>
           </Link>
 
-          <nav className="bank-intro-nav" aria-label="Banking portals" style={{ display: "none" }}>
+          <nav className="bank-intro-nav" aria-label="Banking portals">
             {roles.map((role) => (
               <Link
                 key={role.name}
-                href={`/login?role=${encodeURIComponent(role.name)}`}
+                href={
+  role.name === "Customer"
+    ? "/customer/dashboard"
+    : `/login?role=${encodeURIComponent(role.name)}`
+}
               >
                 {role.name}
               </Link>
