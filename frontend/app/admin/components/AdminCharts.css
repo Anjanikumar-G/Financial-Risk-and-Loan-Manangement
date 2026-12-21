@@ -1,0 +1,230 @@
+
+/* =================================
+   CHART SECTION
+================================= */
+
+.charts-section {
+  margin: 30px 0;
+}
+
+/* =================================
+   CHART HEADING
+================================= */
+
+.charts-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 22px;
+}
+
+.charts-heading h2 {
+  font-size: 21px;
+  font-weight: 700;
+  color: #000000;
+  margin: 0 0 7px;
+}
+
+.charts-heading p {
+  font-size: 13px;
+  color: #777777;
+  margin: 0 0 10px;
+}
+
+/* Sample Data Label */
+
+.sample-label {
+  display: inline-block;
+  padding: 7px 13px;
+  background-color: #EAF8E6;
+  color: #287D22;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+/* =================================
+   DATE FILTER AND DOWNLOAD BUTTON
+================================= */
+
+.chart-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Date Filter */
+
+.period-select {
+  min-width: 165px;
+  padding: 12px 15px;
+  border: 1.5px solid #59C749;
+  border-radius: 10px;
+  background-color: #FFFDF1;
+  color: #000000;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  outline: none;
+  transition: all 0.25s ease;
+}
+
+.period-select:hover {
+  background-color: #EAF8E6;
+  border-color: #43AD36;
+}
+
+.period-select:focus {
+  box-shadow: 0 0 0 3px rgba(89, 199, 73, 0.2);
+}
+
+/* Download Report Button */
+
+.download-report {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 13px 20px;
+  border: 2px solid #000000;
+  border-radius: 10px;
+  background-color: #000000;
+  color: #59C749;
+  font-size: 13px;
+  font-weight: 700;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.download-report:hover {
+  background-color: #59C749;
+  color: #000000;
+  border-color: #59C749;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.12);
+}
+
+.download-report:active {
+  transform: scale(0.97);
+}
+
+/* =================================
+   CHART GRID
+================================= */
+
+.charts-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+/* Individual Chart Card */
+
+.chart-card {
+  background: #FFFFFF;
+  border: 1px solid #E8E8DC;
+  border-radius: 13px;
+  padding: 20px;
+  min-width: 0;
+  transition: all 0.2s ease;
+}
+
+.chart-card:hover {
+  border-color: #59C749;
+}
+
+/* Chart Title */
+
+.chart-title {
+  margin-bottom: 18px;
+}
+
+.chart-title h3 {
+  font-size: 15px;
+  font-weight: 600;
+  margin: 0 0 6px;
+  color: #000000;
+}
+
+.chart-title p {
+  color: #777777;
+  font-size: 11px;
+  margin: 0;
+}
+
+/* Chart Size */
+
+.chart-container {
+  position: relative;
+  height: 260px;
+  width: 100%;
+}
+
+.doughnut-container {
+  max-width: 340px;
+  margin: 0 auto;
+}
+
+/* =================================
+   TABLET RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 900px) {
+  .charts-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .charts-heading {
+    flex-wrap: wrap;
+  }
+}
+
+/* =================================
+   MOBILE RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 700px) {
+  .charts-heading {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .chart-actions {
+    width: 100%;
+    flex-wrap: wrap;
+  }
+
+  .period-select,
+  .download-report {
+    flex: 1;
+    min-width: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .chart-card {
+    padding: 14px;
+  }
+
+  .chart-container {
+    height: 230px;
+  }
+
+  .charts-heading h2 {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 400px) {
+  .chart-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .period-select,
+  .download-report {
+    width: 100%;
+  }
+}
