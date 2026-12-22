@@ -1,7 +1,12 @@
 
 "use client";
+import LoanManagement from "./components/LoanManagement";
+import CreditRiskAnalysis from "./components/CreditAndRisk";
+import FraudDetection from "./components/FraudDetection";
 import AdminCharts from "./components/AdminCharts";
 import CustomerManagement from "./components/CustomerManagement";
+import AnalyticsReports from "./components/AnalyticsAndReports";
+import AuditCompliance from "./components/AuditAndCompliance";
 import { useState } from "react";
 import {
   LayoutDashboard,
@@ -179,6 +184,16 @@ export default function AdminDashboard() {
         </header>
 
               {activeMenu === "Customer Management" && <CustomerManagement />}
+
+              {activeMenu === "Loan Management" && <LoanManagement />}
+
+              {activeMenu === "Credit & Risk Analysis" && <CreditRiskAnalysis />}
+
+              {activeMenu === "Fraud Detection" && <FraudDetection />}
+
+              {activeMenu === "Analytics & Reports" && <AnalyticsReports />}
+
+              {activeMenu === "Audit & Compliance" && <AuditCompliance />}
 
       {/* Dashboard Overview */}
       <section className="welcome-section">

@@ -16,7 +16,8 @@
 
 .admin-layout {
   display: flex;
-  min-height: 100vh;
+  height: 100vh;
+  overflow: hidden;
   background: var(--milky);
   color: var(--black);
   font-family: Arial, Helvetica, sans-serif;
@@ -27,12 +28,14 @@
 .admin-sidebar {
   width: 265px;
   min-width: 265px;
+  height: 100vh;
   background: var(--mantis);
   color: var(--white);
   padding: 25px 17px;
   display: flex;
   flex-direction: column;
-  min-height: 100vh;
+  overflow: hidden;
+  flex-shrink: 0;
 }
 
 .admin-brand {
@@ -167,6 +170,9 @@
 .admin-main {
   flex: 1;
   min-width: 0;
+  height: 100vh;
+  overflow-y: auto;
+  overflow-x: hidden;
   padding: 25px 32px;
 }
 
