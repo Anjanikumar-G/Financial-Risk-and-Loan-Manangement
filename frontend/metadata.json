@@ -1,0 +1,6 @@
+{
+  "name": "Mantis Bank — Financial Validation & Loan Intelligence",
+  "description": "Glassmorphic frontend platform for automated loan verification, credit scoring, risk assessment, fraud detection, and AI financial analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
